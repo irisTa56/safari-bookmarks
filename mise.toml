@@ -36,7 +36,7 @@ if [ "$(git rev-parse --git-dir)" = "$(git rev-parse --git-common-dir)" ]; then 
 # `tasks/README.md` says why `ref` is a full sha on its `main`.
 [task_config]
 includes = [
-  "git::https://github.com/irisTa56/dotfiles.git//tasks?ref=54736fdbc14017c0a8b5a8b95c14bbbc1a838ba8",
+  "git::https://github.com/irisTa56/dotfiles.git//tasks?ref=72f5e4328e3c90ae30ce7cf82ec47c3918266d08",
 ]
 
 # CI runs each `qa:` task as a job of its own (.github/workflows/ci.yml), so a new
