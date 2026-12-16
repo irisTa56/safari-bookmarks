@@ -5,7 +5,7 @@
   "description": "Type-checking only: Chrome loads extension/ and Node runs scripts/ as they are, with no build.",
   "devDependencies": {
     "@types/chrome": "^0.3.10",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.2"
   }
 }
